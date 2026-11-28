@@ -6,7 +6,7 @@ permalink: /terms.html
 
 Effective 28 November 2026
 
-Pictini is provided by Tien Huynh. These terms apply to the use of Pictini and its optional Pictini Pro purchase. Apple’s [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to the App Store download and governs the app license. These terms supplement that agreement. Mandatory consumer rights and the Standard EULA take priority if there is a conflict.
+Pictini is provided by Elmar Van Cleynenbreugel (Studio EC). These terms apply to the use of Pictini and its optional Pictini Pro purchase. Apple’s [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to the App Store download and governs the app license. These terms supplement that agreement. Mandatory consumer rights and the Standard EULA take priority if there is a conflict.
 
 ## Your projects
 

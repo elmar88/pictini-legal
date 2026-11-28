@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 Effective 28 November 2026
 
-Pictini is a photo collage app for iPhone. This policy covers Pictini and its support pages. Tien Huynh, the developer of Pictini, is responsible for the information received through Pictini support.
+Pictini is a photo collage app for iPhone. This policy covers Pictini and its support pages. Elmar Van Cleynenbreugel (Studio EC), the developer of Pictini, is responsible for the information received through Pictini support.
 
 ## Photos, videos, and projects
 
