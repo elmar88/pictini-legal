@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: "Pictini" | escape }}</title>
+<style>
+:root{color-scheme:light;color:#322420;background:#faf6ee;font:16px/1.65 system-ui,sans-serif}
+body{margin:0 auto;max-width:42rem;padding:40px 24px 64px}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap;border-bottom:1px solid #ddd3c8;padding-bottom:16px}
+a{color:#863e39;text-underline-offset:3px}
+h1,h2{line-height:1.2;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,6vw,3rem);margin:34px 0 12px}
+h2{font-size:1.35rem;margin-top:2rem}
+</style>
+<nav aria-label="Pictini links">
+<a href="{{ '/' | relative_url }}">Support</a>
+<a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
+<a href="{{ '/terms.html' | relative_url }}">Terms</a>
+</nav>
+<main>{{ content }}</main>
+</html>
