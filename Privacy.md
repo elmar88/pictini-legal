@@ -10,7 +10,7 @@ Pictini is a photo collage app for iPhone and Android. This policy covers Pictin
 
 ## Photos, videos, and projects
 
-You choose what to import through your operating system's media or file picker. Pictini copies selected media into its private storage on your device. It uses these copies to display and edit your projects, including when you remove a photo's background. Your drafts and imported media are processed on the device. Pictini has no account system, cloud project service, ads, or in-app analytics. The developer does not receive your photo library, project contents, or exports through the app.
+You choose what to import through your operating system's media or file picker. Pictini copies selected media into its private storage on your device. It uses these copies to display and edit your projects, including when you remove a photo's background. Your drafts and imported media are processed on the device. Pictini has no account system, cloud project service, or ads. Studio EC does not use a separate in-app analytics service. The developer does not receive your photo library, project contents, or exports through the app.
 
 Pictini keeps draft records and media copies in app storage so you can edit them later. Deleting a draft removes its project record. Imported copies may remain in app storage until you delete the app. Deleting the app removes its local drafts and copies. Exported files that you saved elsewhere can be managed separately. iOS backups may include app data depending on your device settings. Pictini excludes its private Android data from operating system backups and transfers.
 
@@ -22,7 +22,7 @@ On iPhone, the app requests permission to add to Photos when you choose Save to 
 
 Apple processes the optional Pictini Pro purchase and refunds through the App Store. The app checks Apple's verified purchase status to unlock Pro and restore access. Your Apple Account password and payment card details stay with Apple. Apple may make transaction information and aggregate sales reports available to the developer. If you rate Pictini or choose to share device diagnostics, Apple handles those interactions under its own privacy policy. [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 
-On Android, Google Play processes the optional Pictini Pro purchase and refunds. Pictini uses Google Play purchase information to verify and restore Pro and stores the verified receipt on the device. Google Play handles your Google Account sign-in and payment details. Google may provide the developer with order information and sales reports through Play Console. Google handles interactions you choose to make in Google Play, including ratings and reviews, under its own privacy policy. [Google Privacy Policy](https://policies.google.com/privacy)
+On Android, Google Play processes the optional Pictini Pro purchase and refunds. Pictini uses Google Play purchase information to verify and restore Pro and stores the verified receipt on the device. Google Play handles your Google Account sign-in and payment details. The Play Billing library may send operational and diagnostic information to Google as part of the billing service. Google may provide the developer with order information and sales reports through Play Console. Google handles interactions you choose to make in Google Play, including ratings and reviews, under its own privacy policy. [Google Privacy Policy](https://policies.google.com/privacy)
 
 ## Support and this website
 
